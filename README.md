@@ -4,10 +4,11 @@
 [![rank](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/abditjikahuripan/santal-kitchen-table/rank.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
 [![reward](https://make.fun/badge/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce/abditjikahuripan/santal-kitchen-table/reward.svg)](https://make.fun/bounty/u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce)
 
-A beginner DIY perfume recipe inspired by the publicly known notes of
-Santal 33 - sandalwood, cardamom, iris, violet, ambrox, leather, papyrus
-and cedar - with grams for a 100 gram batch, maceration and curing steps,
-and a patch-test warning, all under 1000 characters.
+A beginner-friendly DIY perfume recipe inspired by the publicly known
+notes of Santal 33 — sandalwood, cardamom, iris, violet, ambrox, leather,
+papyrus and cedar. It gives exact grams for a 100 g batch (summing to 100),
+step-by-step mixing, maceration and curing times, and patch-test, IFRA and
+flammability warnings, all in under 1000 characters.
 
 ## Run it
 
@@ -15,7 +16,8 @@ and a patch-test warning, all under 1000 characters.
 python3 -P -s main.py
 ```
 
-Writes the recipe to `/output/entry.txt`, or `./entry.txt` without `/output`.
+Writes the recipe to `/output/entry.txt`, or `./entry.txt` when `/output`
+does not exist. No dependencies; Python 3 standard library only.
 
 ---
 
