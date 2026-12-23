@@ -7,8 +7,9 @@
 A beginner-friendly DIY perfume recipe inspired by the publicly known
 notes of Santal 33 — sandalwood, cardamom, iris, violet, ambrox, leather,
 papyrus and cedar. It gives exact grams for a 100 g batch (summing to 100),
-step-by-step mixing, maceration and curing times, and patch-test, IFRA and
-flammability warnings, all in under 1000 characters.
+step-by-step mixing, maceration and curing times, patch-test, IFRA and
+flammability warnings, plus upright storage away from heat and sunlight with
+a 12-month use window — all in under 1000 characters.
 
 ## Run it
 
